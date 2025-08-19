@@ -1,0 +1,17 @@
+body{
+    height: 98vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    /* border:2px solid ; */
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid;
+}
+
+h2{
+    text-align: center;
+}
